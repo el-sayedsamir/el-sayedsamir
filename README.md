@@ -1,4 +1,4 @@
-![Banner](./watermarked_img_7678321915928580041.jpg)
+![Banner](./banner.jpg)
 
 <div align="center">
 
