@@ -247,5 +247,37 @@
 <br/>
 
 <div align="center">
+  <img src="assets/divider.svg" width="100%" />
+</div>
+
+## 📚 Curated Engineering Library (GitHub Stars)
+
+<p>Organized study &amp; reference lists of the best open-source tools, books, and courses in Data Engineering, ML, and AI:</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏗️ <a href="https://github.com/stars/el-sayedsamir/lists/data-engineering">Data Engineering</a></h4>
+      <p>DE Zoomcamp, Data Engineer Handbook, DE Cookbook, Airflow, dbt, DuckDB &amp; Polars.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/stars/el-sayedsamir/lists/ml-ai-genai">ML, AI &amp; GenAI</a></h4>
+      <p>ML Zoomcamp, Made With ML, LLMs from Scratch, Chip Huyen AI Engineering, XGBoost, SHAP &amp; Microsoft GenAI.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📚 <a href="https://github.com/stars/el-sayedsamir/lists/books-interviews">Books &amp; Interviews</a></h4>
+      <p>Hands-On ML (3rd Ed.), Python Data Science Handbook, Python for Data Analysis, Kevin Murphy PML, System Design Primer &amp; Coding Interview University.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ <a href="https://github.com/stars/el-sayedsamir/lists/apis-datasets">APIs &amp; Datasets</a></h4>
+      <p>FastAPI &amp; Awesome Public Datasets for building real-world portfolio projects.</p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+<div align="center">
   <img src="assets/footer-wave.svg" alt="Footer Wave" width="100%" />
 </div>
