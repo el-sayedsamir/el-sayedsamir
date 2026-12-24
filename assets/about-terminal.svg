@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" fill="none">
+  <title>El-Sayed Samir Farag — Profile JSON</title>
   <defs>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.7"/>
@@ -19,9 +20,9 @@
       .pun { fill: #8B949E; }
       .dim { fill: #6E7681; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes pulse { 0%, 100% { opacity: 1; r: 4.5; } 50% { opacity: 0.45; r: 3.5; } }
-      .cursor { animation: blink 1.05s infinite; }
-      .live-dot { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.1; } }
+      .cursor { animation: blink 1.05s infinite; fill: #00D4FF; }
+      .live-halo { animation: pulse 2s ease-in-out infinite; }
     </style>
   </defs>
   <rect x="1.5" y="1.5" width="857" height="277" rx="14" fill="#0D1117" stroke="url(#borderGrad)" stroke-width="1.5"/>
@@ -32,16 +33,16 @@
   <circle cx="64" cy="21" r="6" fill="#27C93F"/>
   <text x="430" y="25" text-anchor="middle" class="title" fill="#8B949E">elsayed@data-ml-lab — profile.json</text>
   <rect x="708" y="10" width="134" height="22" rx="11" fill="#0F2922" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
-  <circle cx="723" cy="21" r="4.5" fill="#10B981" class="live-dot"/>
+  <circle cx="723" cy="21" r="6.5" fill="#10B981" class="live-halo"/>
+  <circle cx="723" cy="21" r="3.8" fill="#10B981"/>
   <text x="735" y="25" class="title" fill="#34D399" font-size="11">OPEN TO WORK</text>
-  <text x="26" y="68" class="mono"><tspan class="dim">01</tspan>  <tspan class="pun">{</tspan></text>
-  <text x="26" y="92" class="mono"><tspan class="dim">02</tspan>    <tspan class="key">"engineer"</tspan><tspan class="pun">: </tspan><tspan class="acc">"El-Sayed Samir Farag"</tspan><tspan class="pun">,</tspan></text>
-  <text x="26" y="116" class="mono"><tspan class="dim">03</tspan>    <tspan class="key">"role"</tspan><tspan class="pun">: </tspan><tspan class="str">"Data &amp; Machine Learning Engineer (Freelance &amp; Trainee)"</tspan><tspan class="pun">,</tspan></text>
-  <text x="26" y="140" class="mono"><tspan class="dim">04</tspan>    <tspan class="key">"education"</tspan><tspan class="pun">: </tspan><tspan class="str">"3rd-Year CS &amp; IS (AI / IS Track) @ Tanta University, Egypt"</tspan><tspan class="pun">,</tspan></text>
-  <text x="26" y="164" class="mono"><tspan class="dim">05</tspan>    <tspan class="key">"tracks"</tspan><tspan class="pun">: [</tspan><tspan class="hi">"DEPI Microsoft Data Engineer (R5)"</tspan><tspan class="pun">, </tspan><tspan class="hi">"NTI Machine Learning"</tspan><tspan class="pun">],</tspan></text>
-  <text x="26" y="188" class="mono"><tspan class="dim">06</tspan>    <tspan class="key">"focus"</tspan><tspan class="pun">: [</tspan><tspan class="str">"Real-Time ETL"</tspan><tspan class="pun">, </tspan><tspan class="str">"Azure &amp; SQL Server"</tspan><tspan class="pun">, </tspan><tspan class="str">"Explainable ML (SHAP)"</tspan><tspan class="pun">],</tspan></text>
-  <text x="26" y="212" class="mono"><tspan class="dim">07</tspan>    <tspan class="key">"open_to"</tspan><tspan class="pun">: </tspan><tspan class="hi">"Data Engineering, ML &amp; Analytics Internships / Junior / Freelance"</tspan></text>
-  <text x="26" y="236" class="mono"><tspan class="dim">08</tspan>  <tspan class="pun">}</tspan></text>
-  <text x="26" y="262" class="mono"><tspan fill="#10B981">➜</tspan><tspan fill="#38BDF8"> ~/portfolio</tspan><tspan class="pun"> $ </tspan><tspan fill="#E6EDF3">./explore_projects.sh --metrics</tspan></text>
-  <rect x="408" y="249" width="8.5" height="16" rx="1.5" fill="#00D4FF" class="cursor"/>
+  <text x="26" y="68" class="mono" xml:space="preserve"><tspan class="dim">01</tspan>  <tspan class="pun">{</tspan></text>
+  <text x="26" y="92" class="mono" xml:space="preserve"><tspan class="dim">02</tspan>    <tspan class="key">"engineer"</tspan><tspan class="pun">: </tspan><tspan class="acc">"El-Sayed Samir Farag"</tspan><tspan class="pun">,</tspan></text>
+  <text x="26" y="116" class="mono" xml:space="preserve"><tspan class="dim">03</tspan>    <tspan class="key">"role"</tspan><tspan class="pun">: </tspan><tspan class="str">"Data &amp; Machine Learning Engineer (Freelance &amp; Trainee)"</tspan><tspan class="pun">,</tspan></text>
+  <text x="26" y="140" class="mono" xml:space="preserve"><tspan class="dim">04</tspan>    <tspan class="key">"education"</tspan><tspan class="pun">: </tspan><tspan class="str">"3rd-Year CS &amp; IS (AI / IS Track) @ Tanta University, Egypt"</tspan><tspan class="pun">,</tspan></text>
+  <text x="26" y="164" class="mono" xml:space="preserve"><tspan class="dim">05</tspan>    <tspan class="key">"tracks"</tspan><tspan class="pun">: [</tspan><tspan class="hi">"DEPI Microsoft Data Engineer (R5)"</tspan><tspan class="pun">, </tspan><tspan class="hi">"NTI Machine Learning"</tspan><tspan class="pun">],</tspan></text>
+  <text x="26" y="188" class="mono" xml:space="preserve"><tspan class="dim">06</tspan>    <tspan class="key">"focus"</tspan><tspan class="pun">: [</tspan><tspan class="str">"Real-Time ETL"</tspan><tspan class="pun">, </tspan><tspan class="str">"Azure &amp; SQL Server"</tspan><tspan class="pun">, </tspan><tspan class="str">"Explainable ML (SHAP)"</tspan><tspan class="pun">],</tspan></text>
+  <text x="26" y="212" class="mono" xml:space="preserve"><tspan class="dim">07</tspan>    <tspan class="key">"open_to"</tspan><tspan class="pun">: </tspan><tspan class="hi">"Data Engineering, ML &amp; Analytics Internships / Junior / Freelance"</tspan></text>
+  <text x="26" y="236" class="mono" xml:space="preserve"><tspan class="dim">08</tspan>  <tspan class="pun">}</tspan></text>
+  <text x="26" y="262" class="mono" xml:space="preserve"><tspan fill="#10B981">➜</tspan><tspan fill="#38BDF8"> ~/portfolio</tspan><tspan class="pun"> $ </tspan><tspan fill="#E6EDF3">./explore_projects.sh --metrics </tspan><tspan class="cursor">▊</tspan></text>
 </svg>

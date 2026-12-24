@@ -14,13 +14,15 @@
   <a href="https://www.linkedin.com/in/elsayedfarag/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:elsayedabohissen36@gmail.com">
+  <a href="mailto:abohissenelsayed737@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/el-sayedsamir?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-7_Shipped-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
+    <img src="https://img.shields.io/badge/Projects-7_Featured-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Featured Projects" />
   </a>
-  <img src="https://img.shields.io/badge/Open_to_Work-Internships_%7C_Junior_%7C_Freelance-7C3AED?style=for-the-badge" alt="Open to Work" />
+  <a href="mailto:abohissenelsayed737@gmail.com?subject=Opportunity%20for%20El-Sayed%20Samir">
+    <img src="https://img.shields.io/badge/Open_to_Work-Internships_%7C_Junior_%7C_Freelance-7C3AED?style=for-the-badge" alt="Open to Work" />
+  </a>
 </div>
 
 <br/>
@@ -38,13 +40,13 @@
 <br/>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## 🛠️ Tech Stack & Engineering Toolkit
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,azure,postgres,docker,fastapi,sklearn,git,github,githubactions,vscode,linux,aws&theme=dark&perline=12" alt="Core Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=python,azure,postgres,docker,fastapi,sklearn,git,github,githubactions,vscode,linux&theme=dark&perline=11" alt="Core Skill Icons" />
 </div>
 
 <br/>
@@ -53,7 +55,7 @@
 
 **Data Engineering & Cloud**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL_%2F_T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SQL / T-SQL](https://img.shields.io/badge/SQL_%2F_T--SQL-0284C7?style=flat-square)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
@@ -83,7 +85,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## 🚀 Flagship Projects
@@ -113,7 +115,7 @@
       <p>
         <img src="https://img.shields.io/badge/NTI_ML_Track-Graduation-7C3AED?style=flat-square" />
         <img src="https://img.shields.io/badge/69%2C970_Records-0EA5E9?style=flat-square" />
-        <img src="https://img.shields.io/badge/PR--AUC-0.1599_vs_0.0897-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/PR--AUC-0.1599_vs_0.0897_Base-10B981?style=flat-square" />
       </p>
       <p>End-to-end 30-day hospital readmission prediction platform combining a weighted ensemble with per-patient <b>TreeSHAP</b> explanations and a PostgreSQL audit layer.</p>
       <p><code>XGBoost</code> <code>Scikit-learn</code> <code>TreeSHAP</code> <code>PostgreSQL</code> <code>SQLAlchemy</code> <code>Streamlit</code></p>
@@ -121,7 +123,7 @@
         <summary>🔍 Architecture &amp; Highlights</summary>
         <ul>
           <li>Deduplicated &amp; anonymized <b>69,970</b> clinical records; benchmarked against BiLSTM.</li>
-          <li>Weighted ensemble: XGBoost (50%) + Random Forest (30%) + Logistic Regression (20%) achieving <b>0.6451 ROC-AUC</b>.</li>
+          <li>Weighted ensemble (XGBoost 50% + RF 30% + LR 20%): <b>0.6451 ROC-AUC</b> &amp; <b>0.1599 PR-AUC</b> (<b>1.78×</b> the 0.0897 baseline prevalence; high-risk cohort shows <b>1.61×</b> readmission lift — 14.45% vs. 6.37% low-risk).</li>
           <li>3-tab Streamlit triage simulator with live SHAP waterfall plots and PostgreSQL audit logging.</li>
         </ul>
       </details>
@@ -187,10 +189,14 @@
   </tr>
 </table>
 
+<p align="center">
+  <sub>Plus earlier ML practice repositories (<a href="https://github.com/el-sayedsamir/cardiovascular-disease-svm">cardiovascular-disease-svm</a>, <a href="https://github.com/el-sayedsamir/ML_Projects">ML_Projects</a>) · <a href="https://github.com/el-sayedsamir?tab=repositories">Browse all 10 public repositories →</a></sub>
+</p>
+
 <br/>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## 🏆 Training, Certifications & Honors
@@ -223,14 +229,14 @@
 <br/>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## 📈 Live GitHub Activity
 
 <div align="center">
   <a href="https://github.com/el-sayedsamir">
-    <img src="https://streak-stats.demolab.com/?user=el-sayedsamir&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com/?user=el-sayedsamir&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8" alt="GitHub Streak" />
   </a>
 </div>
 
@@ -247,28 +253,28 @@
 <br/>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </div>
 
 ## 📚 Curated Engineering Library (GitHub Stars)
 
-<p>Organized study &amp; reference lists of the best open-source tools, books, and courses in Data Engineering, ML, and AI:</p>
+<p>Organized study &amp; reference lists of open-source tools, books, and courses in Data Engineering, ML, and AI:</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>🏗️ <a href="https://github.com/stars/el-sayedsamir/lists/data-engineering">Data Engineering</a></h4>
-      <p>DE Zoomcamp, Data Engineer Handbook, DE Cookbook, Airflow, dbt, DuckDB &amp; Polars.</p>
+      <p>DE Zoomcamp, Awesome Data Engineering, Apache Airflow, dbt, DuckDB &amp; Polars.</p>
     </td>
     <td width="50%" valign="top">
       <h4>🤖 <a href="https://github.com/stars/el-sayedsamir/lists/ml-ai-genai">ML, AI &amp; GenAI</a></h4>
-      <p>ML Zoomcamp, Made With ML, LLMs from Scratch, Chip Huyen AI Engineering, XGBoost, SHAP &amp; Microsoft GenAI.</p>
+      <p>ML Zoomcamp, Made With ML, LLMs from Scratch, XGBoost, SHAP &amp; Microsoft ML for Beginners.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>📚 <a href="https://github.com/stars/el-sayedsamir/lists/books-interviews">Books &amp; Interviews</a></h4>
-      <p>Hands-On ML (3rd Ed.), Python Data Science Handbook, Python for Data Analysis, Kevin Murphy PML, System Design Primer &amp; Coding Interview University.</p>
+      <p>Free Programming Books, System Design Primer, Coding Interview University &amp; The Algorithms (Python).</p>
     </td>
     <td width="50%" valign="top">
       <h4>⚡ <a href="https://github.com/stars/el-sayedsamir/lists/apis-datasets">APIs &amp; Datasets</a></h4>
@@ -278,6 +284,15 @@
 </table>
 
 <br/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/elsayedfarag/">LinkedIn</a> ·
+  <a href="mailto:abohissenelsayed737@gmail.com">abohissenelsayed737@gmail.com</a> ·
+  <a href="https://github.com/el-sayedsamir?tab=repositories">All Repositories</a>
+</p>
+
 <div align="center">
-  <img src="assets/footer-wave.svg" alt="Footer Wave" width="100%" />
+  <a href="mailto:abohissenelsayed737@gmail.com?subject=Let%27s%20Connect%20%E2%80%94%20El-Sayed%20Samir">
+    <img src="assets/footer-wave.svg" alt="Let's build reliable data systems and practical ML together." width="100%" />
+  </a>
 </div>

@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="115" viewBox="0 0 860 115" fill="none">
+  <title>El-Sayed Samir Farag — Contact Footer</title>
   <defs>
+    <clipPath id="footerClip"><rect x="0.5" y="0.5" width="859" height="114" rx="14"/></clipPath>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00D4FF" stop-opacity="0.35"/><stop offset="50%" stop-color="#7C3AED" stop-opacity="0.45"/><stop offset="100%" stop-color="#10B981" stop-opacity="0.35"/></linearGradient>
     <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%"><stop offset="0%" stop-color="#0284C7" stop-opacity="0.28"/><stop offset="50%" stop-color="#6D28D9" stop-opacity="0.32"/><stop offset="100%" stop-color="#059669" stop-opacity="0.28"/></linearGradient>
     <style>
@@ -11,9 +13,12 @@
       .w2 { animation: drift2 9s ease-in-out infinite; }
     </style>
   </defs>
-  <rect x="0" y="0" width="860" height="115" rx="14" fill="#0D1117"/>
-  <g class="w1"><path d="M-40 72 C120 35, 290 105, 450 66 C610 27, 740 96, 900 58 L900 115 L-40 115 Z" fill="url(#waveGrad1)"/></g>
-  <g class="w2"><path d="M-40 84 C140 112, 310 42, 490 78 C660 110, 770 48, 900 74 L900 115 L-40 115 Z" fill="url(#waveGrad2)"/></g>
-  <text x="430" y="42" text-anchor="middle" class="ft">Let’s build reliable data systems &amp; practical ML together.</text>
-  <text x="430" y="64" text-anchor="middle" class="fsub">El-Sayed Samir Farag  ·  Data &amp; Machine Learning Engineer  ·  Egypt</text>
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="860" height="115" rx="14" fill="#0D1117"/>
+    <g class="w1"><path d="M-40 72 C120 35, 290 105, 450 66 C610 27, 740 96, 900 58 L900 115 L-40 115 Z" fill="url(#waveGrad1)"/></g>
+    <g class="w2"><path d="M-40 84 C140 112, 310 42, 490 78 C660 110, 770 48, 900 74 L900 115 L-40 115 Z" fill="url(#waveGrad2)"/></g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="114" rx="14" stroke="#21262D" stroke-width="1"/>
+  <text x="430" y="36" text-anchor="middle" class="ft">Let’s build reliable data systems &amp; practical ML together.</text>
+  <text x="430" y="56" text-anchor="middle" class="fsub">El-Sayed Samir Farag  ·  Data &amp; Machine Learning Engineer  ·  Egypt</text>
 </svg>
